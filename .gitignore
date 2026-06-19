@@ -1,0 +1,65 @@
+# Track only shallow home-dir files. Exclude everything heavy.
+
+# OS / cloud sync dirs
+OneDrive/
+OneDrive*/
+Desktop/
+Documents/
+Downloads/
+Pictures/
+Music/
+Videos/
+Contacts/
+Favorites/
+Links/
+Searches/
+Saved Games/
+3D Objects/
+
+# Windows AppData
+AppData/
+
+# Claude internal
+.claude/projects/
+.claude/plugins/cache/
+.claude/todos/
+.claude/shell-snapshots/
+.claude/statsig/
+.claude/.credentials.json
+.claude/history.jsonl
+.claude/ide/
+.claude/oauth/
+.claude/__store.db*
+
+# Dev caches
+node_modules/
+.cache/
+.npm/
+.cargo/
+.rustup/
+.gradle/
+.m2/
+.nuget/
+.dotnet/
+.android/
+.vscode/
+.vscode-insiders/
+.bun/
+.deno/
+.pnpm-store/
+.yarn/
+
+# Secrets / creds
+.gnupg/
+.ssh/
+.aws/
+.azure/
+.kube/
+.docker/
+
+# Misc
+*.log
+*.tmp
+*.lock
+.DS_Store
+Thumbs.db
