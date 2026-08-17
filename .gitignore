@@ -1,65 +1,46 @@
-# Track only shallow home-dir files. Exclude everything heavy.
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
 
-# OS / cloud sync dirs
-OneDrive/
-OneDrive*/
-Desktop/
-Documents/
-Downloads/
-Pictures/
-Music/
-Videos/
-Contacts/
-Favorites/
-Links/
-Searches/
-Saved Games/
-3D Objects/
+# testing
+/coverage
 
-# Windows AppData
-AppData/
+# next.js
+/.next/
+/out/
 
-# Claude internal
-.claude/projects/
-.claude/plugins/cache/
-.claude/todos/
-.claude/shell-snapshots/
-.claude/statsig/
-.claude/.credentials.json
-.claude/history.jsonl
-.claude/ide/
-.claude/oauth/
-.claude/__store.db*
+# production
+/build
 
-# Dev caches
-node_modules/
-.cache/
-.npm/
-.cargo/
-.rustup/
-.gradle/
-.m2/
-.nuget/
-.dotnet/
-.android/
-.vscode/
-.vscode-insiders/
-.bun/
-.deno/
-.pnpm-store/
-.yarn/
+# netlify
+/.netlify/
 
-# Secrets / creds
-.gnupg/
-.ssh/
-.aws/
-.azure/
-.kube/
-.docker/
-
-# Misc
-*.log
-*.tmp
-*.lock
+# misc
 .DS_Store
-Thumbs.db
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files — never commit a real value
+.env*
+!.env.example
+
+# private planning docs — business-sensitive, not for a public repo
+/docs/plans/
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts

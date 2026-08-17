@@ -1,0 +1,43 @@
+/* Design tokens: type scale, spacing, light + dark palettes.
+   Theme is switched via [data-theme] on <html>, set by the blocking
+   script in layout.tsx before first paint — never prefers-color-scheme
+   alone, so the explicit toggle in ThemeToggle can override it. */
+
+:root {
+  /* Light palette (default) */
+  --color-bg: #fdfcfa;
+  --color-bg-elevated: #ffffff;
+  --color-fg: #17181a;
+  --color-fg-muted: #55585e;
+  --color-border: #e4e2dd;
+  --color-accent: #b5502d;
+  --color-accent-fg: #fdfcfa;
+  --color-focus-ring: #b5502d;
+
+  /* Type scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.5rem;
+  --text-5xl: 3.5rem;
+
+  /* Spacing scale (section rhythm, on top of Tailwind's default scale) */
+  --space-section-y: 6rem;
+  --space-section-y-sm: 3.5rem;
+  --space-content-max: 72rem;
+}
+
+[data-theme="dark"] {
+  --color-bg: #131211;
+  --color-bg-elevated: #1b1a18;
+  --color-fg: #f1efe9;
+  --color-fg-muted: #b3afa6;
+  --color-border: #322f2b;
+  --color-accent: #e08a5f;
+  --color-accent-fg: #131211;
+  --color-focus-ring: #e08a5f;
+}
