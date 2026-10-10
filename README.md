@@ -8,10 +8,9 @@ Portfolio and lead-capture site for Anuda Pasandul, IT project manager and web d
 
 ```bash
 npm install
-cp .env.example .env.local   # set NEXT_PUBLIC_SITE_URL
+cp .env.example .env.local   # set NEXT_PUBLIC_SITE_URL and the Resend keys
 npm run dev                  # http://localhost:3000
 ```
 
 Other scripts: `npm run build`, `npm run start`, `npm run lint`.
-
-A production build fails on purpose when `NEXT_PUBLIC_SITE_URL` is missing, so canonical URLs never point at localhost.
+Set `NEXT_PUBLIC_SITE_URL` before a production build. Without it, canonical URLs fall back to `http://localhost:3000`.
